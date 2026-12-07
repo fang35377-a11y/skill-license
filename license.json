@@ -1,0 +1,20 @@
+{
+  "2026": {
+    "password_hash": "sha256:af7a60f26539969b81148c240ac730cce98b8d78ae54e9cea9f084a9d9631976",
+    "status": "active",
+    "note": "2026年度口令配置",
+    "updated_at": "2026-12-07"
+  },
+  "2027": {
+    "password_hash": "sha256:ca329cd517fb457be2a56a5b02877775301b0fcfc1255821f4fce4958896b996",
+    "status": "active",
+    "note": "2027年度口令配置",
+    "updated_at": "2026-12-07"
+  },
+  "meta": {
+    "schema_version": "1.0",
+    "description": "项目混剪 Skill 年度口令配置",
+    "usage": "每年1月1日前更新对应年份的 password_hash 和 status",
+    "contact": "联系 Skill 授权方获取新口令"
+  }
+}
